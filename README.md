@@ -82,7 +82,7 @@ Imports upstream's `niri` and `dank-material-shell` home modules and the
   dynamic theming (matugen), audio visualizer (cava) and system monitoring
   (dgop) widgets, run as a systemd user service.
 - **Plugins** — `emojiLauncher`, `dockerManager`,
-  `linuxWallpaperEngine`, `dankPinentry`, `dankMenu`, `clipShare`,
+  `dankPinentry`, `dankMenu`, `clipShare`,
   `dmsThemeSync`, `githubNotifier`, `aiOverviewControl`, `claudeCodeUsage`,
   `dmsAgent`, `cliproxyQuota`, `chatManager`, `chatRunner`, `whatsappChat`.
   Plugins that only make sense on one machine stay installed by hand through
